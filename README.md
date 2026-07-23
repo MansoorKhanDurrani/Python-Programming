@@ -1,10 +1,10 @@
-﻿# 🐍 Python Practice — Foundations Series
+﻿#  Python Practice — Foundations Series
 
 A structured collection of Python exercises covering core language fundamentals through to file handling, completed as part of ongoing internship/coursework preparation. Each exercise is developed on its own feature branch and merged into `dev` via pull request, following a strict Git branching workflow.
 
 ---
 
-## 📚 Topics Covered
+##  Topics Covered
 
 | # | Topic | Description |
 |---|-------|-------------|
@@ -27,7 +27,7 @@ A structured collection of Python exercises covering core language fundamentals 
 
 ---
 
-## ✅ Tasks Implemented
+##  Tasks Implemented
 
 - **01 — Variables & Types**: Created warm-up variables with an f-string summary; predicted and verified data types with `type()`.
   
@@ -47,7 +47,7 @@ A structured collection of Python exercises covering core language fundamentals 
 
 ---
 
-## 🚧 Blockers Faced & How They Were Resolved
+##  Blockers Faced & How They Were Resolved
 
 | Blocker | Resolution |
 |---|---|
@@ -64,7 +64,7 @@ A structured collection of Python exercises covering core language fundamentals 
 
 ---
 
-## 🌿 Git Workflow
+##  Git Workflow
 
 This repository follows a strict branching model:
 
